@@ -2,6 +2,8 @@
 > #### Keuntae Kim*, Eunhye Jeong*, Sehyeon Lee, Seohee Yoon, Yong Suk Choi†
 > \*: Equal contribution, †: Corresponding author
 
+**arXiv:** [2510.17921](https://arxiv.org/abs/2510.17921) · **DOI:** [10.48550/arXiv.2510.17921](https://doi.org/10.48550/arXiv.2510.17921)
+
 <details>
   <summary><h2>Abstract</h2></summary>
   <div markdown="1">
@@ -57,6 +59,7 @@ python src/evaluation_strategy/XGBoost.py --model_name "generation_model_name" -
       eprint={2510.17921},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
+      doi={10.48550/arXiv.2510.17921},
       url={https://arxiv.org/abs/2510.17921}, 
 }
 ```
